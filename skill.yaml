@@ -1,0 +1,27 @@
+name: allowlist_username_identity
+title: Allowlist Username Identity
+description: Submit allowlist and bounty entries using a saved username as a durable profile, asking first when no username is assigned, and using each wallet's own username for contact fields.
+category: Finance
+include_in_prompt: false
+skill_improvement:
+  managed: true
+  status: active
+  measurement:
+    proxy_metric_id: objective_success_rate
+    success_criterion: In the 14 day window allowlist and bounty submissions use saved usernames, ask first when no username is assigned, use each wallet's own username for contact and name fields, and show no invented username and no reuse of the main handle for other wallets
+    window_days: 14
+  rationale: Make.fun entries were submitted under invented numbered usernames (assistant-msg-a455670c) without asking, although 200+ saved X usernames already existed in ~/workspace/pixelateids/usernames-all.txt and ~/workspace/pixelateids/usernames-setB-names.txt; the user objected in 37fe3128, d7595ffd and ef4aac21, and the wrong names were locked by a once-per-7-days rename limit until 20 Nov. The same identity error recurred the next day at SparkPoint (5402a3a8), where the agent proposed the main handle @lugasrmdhn as contact for 222 muse wallets and was corrected to use each wallet's own username, with the batch cut to 20. Skill search across username-as-profile, ask-first, per-wallet contact identity and multi-wallet allowlist queries returned no covering skill; the closest hits were the three chain-execution skills. The new skill codifies the durable-profile rule, the ask-first gate, and per-wallet contact identity so the same correction does not have to be re-taught per service.
+  evidence_handles:
+  - assistant-msg-a455670c
+  - 37fe3128
+  - d7595ffd
+  - ef4aac21
+  - 5402a3a8
+  - ~/workspace/makefun/final-report-setB.md
+  - ~/workspace/pixelateids/usernames-all.txt
+  - ~/workspace/pixelateids/usernames-setB-names.txt
+  - ~/MEMORY.md
+  needs_review: false
+  review_after: 2026-11-28T06:29:39.081233+00:00
+  reviewed_at: 2026-11-14T06:29:39.081233+00:00
+  run_id: sirun_d0eabfa73b5944a9a071874cc1a88871
